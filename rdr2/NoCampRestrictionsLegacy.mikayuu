@@ -1,0 +1,10 @@
+{
+  "mikayuu": {
+    "package": "com.malikassd.no-camp-restrictions-legacy-rdr2",
+    "name": "No Camp Restrictions (Legacy)",
+    "version": "v1.0.0",
+    "mikayuu_version": "v1.0.0",
+    "deprecated": true,
+    "url": "https://www.nexusmods.com/reddeadredemption2/mods/7252"
+  }
+}
